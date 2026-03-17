@@ -319,25 +319,14 @@ The DocFusion pipeline consists of four main stages:
 
 ## Demo Screenshots
 
-### Main Dashboard
-Interactive interface where users upload documents and inspect extraction and anomaly results.
-<p align="center">
-<img src="docs/dashboard_main.png" width="900">
-</p>
-
-### Suspicious Region Annotation
+### Forgery Detection Dashboard
 
 <p align="center">
-<img src="docs/dashboard_annotated_v2.png" width="900">
-</p>
-
-### Forgery Heatmap
-<p align="center">
-<img src="docs/dashboard_heatmap_v1.png" width="900">
+  <img src="docs/dashboard_heatmap.png" width="800">
 </p>
 
 <p align="center">
-<img src="docs/dashboard_heatmap.png" width="900">
+  <img src="docs/dashboard_heatmap_v1.png" width="800">
 </p>
 
 # Docker Deployment
