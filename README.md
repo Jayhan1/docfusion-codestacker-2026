@@ -322,13 +322,12 @@ The DocFusion pipeline consists of four main stages:
 ### Forgery Detection Dashboard
 
 <p align="center">
-  <img src="docs/dashboard_heatmap.png" width="800">
+  <img src="https://raw.githubusercontent.com/Jayhan1/docfusion-codestacker-2026/main/docs/dashboard_heatmap.png" width="800">
 </p>
 
 <p align="center">
-  <img src="docs/dashboard_heatmap_v1.png" width="800">
+  <img src="https://raw.githubusercontent.com/Jayhan1/docfusion-codestacker-2026/main/docs/dashboard_heatmap_v1.png" width="800">
 </p>
-
 # Docker Deployment
 
 Build the Docker image:
